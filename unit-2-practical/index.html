@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Event Registration</title>
+</head>
+<body>
+
+    <!-- Heading and short description of the college event -->
+    <h1>Annual TechFest 2026 - Event Registration</h1>
+    <p>Join us for Rungta International Skills University's flagship technical and cultural festival. Fill out the form below to register for your preferred event.</p>
+
+    <!-- Registration Form -->
+    <form action="#" method="post">
+        
+        <!-- Participant Name -->
+        <label for="fullname">Participant Name:</label><br>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required><br><br>
+
+        <!-- Email -->
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" placeholder="example@domain.com" required><br><br>
+
+        <!-- Phone Number -->
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required><br><br>
+
+        <!-- Date of Birth -->
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob" required><br><br>
+
+        <!-- Event Category Selection (Dropdown List) -->
+        <label for="category">Select Event Category:</label><br>
+        <select id="category" name="category" required>
+            <option value="">-- Choose an Event --</option>
+            <option value="hackathon">Web Development Hackathon</option>
+            <option value="coding">Competitive Coding</option>
+            <option value="robotics">Robotics Challenge</option>
+            <option value="quiz">Technical Quiz</option>
+        </select><br><br>
+
+        <!-- Terms and Conditions Checkbox -->
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I agree to the event terms and conditions.</label><br><br>
+
+        <!-- Submit and Reset Buttons -->
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
